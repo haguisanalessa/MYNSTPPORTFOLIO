@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSTP Learning Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">MY NSTP PORTFOLIO</a>
+
+        <button type="button" class="menu-icon" 
+        id="menuBtn" aria-label="Toggle navigation">☰</button>
+        </button>
+
+        <ul class="nav-links" id="sidebarNav">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="reflections.html">Reflections</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">01 | ABOUT ME</p>
+            <h1>
+                Getting to Know Me,
+                <span>My Story &amp; NSTP Goals.</span>
+            </h1>
+            <p class="hero-description">
+                A quick look at my background, what drives me as a student,
+                and what I hope to experience and contribute in NSTP 1.
+            </p>
+        </div>
+    </section>
+
+    <section class="introduction">
+        <div class="section-heading">
+            <p class="subtitle">PERSONAL BACKGROUND</p>
+            <h2>Who I Am</h2>
+        </div>
+
+        <p>
+            Hi! I am Alessa B. Haguisan, a 1st year student
+            taking up  Bachelor of Science in Information Technology  at Davao Del Norte State College.
+            Outside of classes, I enjoy sketching, reading,
+            volunteering, playing chess, or creative projects.
+        </p>
+
+        <p>
+            For me, being a student is not just about earning grades or achieving academic goals. 
+            It is also about developing a sense of responsibility, being aware of the people and communities around me, and finding meaningful ways to contribute.
+            I believe that even small actions can make a difference. Through NSTP, I hope to broaden my understanding of community needs, 
+            develop my sense of civic responsibility, and become someone who can contribute positively to society.
+            I am still learning, growing, and discovering the many ways I can make a difference, both as a student and as a member of my community.
+        </p>
+    </section>
+
+    <section class="portfolio">
+        <div class="section-heading">
+            <p class="subtitle">COURSE EXPECTATIONS</p>
+            <h2>What I Look Forward to in NSTP</h2>
+        </div>
+
+        <div class="card-container three-col">
+            <div class="portfolio-card">
+                <div class="card-number">01</div>
+                <h3>Deeper Civic Awareness</h3>
+                <p>
+                    I want to better understand my role, rights, and
+                    responsibilities as a Filipino citizen and how everyday
+                    choices connect to nation-building.
+                </p>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="card-number">02</div>
+                <h3>Meaningful Service</h3>
+                <p>
+                    I hope to take part in activities and projects that
+                    address real community needs with sincerity, respect,
+                    and teamwork.
+                </p>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="card-number">03</div>
+                <h3>Personal &amp; Leadership Growth</h3>
+                <p>
+                    I look forward to building confidence, empathy, and
+                    collaborative leadership alongside my classmates and
+                    facilitators.
+                </p>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="card-number">04</div>
+                <h3>Lifelong Values &amp; Discipline</h3>
+                <p>
+                    I aim to carry the discipline, compassion, and sense of
+                    accountability I gain in NSTP beyond the classroom and
+                    into my future profession.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="closing">
+        <h2>Small Actions Can Create Meaningful Change.</h2>
+        <p>
+            Read through my learning reflections to see the lessons and
+            insights I have gathered along the way.
+        </p>
+        
+    </section>
+    
+</main>
+
+
+
+<footer>
+
+    <p>© 2026 My NSTP Learning Portfolio | NSTP 1</p>
+
+    <p>Learning, Serving, and Growing as a Filipino Citizen.</p>
+
+</footer>
+
+
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const sidebarNav = document.getElementById("sidebarNav");
+    const mainContent = document.getElementById("mainContent");
+
+    // Toggle sidebar visibility and shift main content when button is clicked
+    menuBtn.addEventListener("click", function () {
+        sidebarNav.classList.toggle("open");
+        menuBtn.classList.toggle("open");
+
+        if (mainContent) {
+            mainContent.classList.toggle("shifted");
+        }
+    });
+
+
+</script>
+
+</body>
+</html>

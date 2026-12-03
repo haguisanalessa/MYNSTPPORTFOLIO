@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSTP Learning Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">MY NSTP PORTFOLIO</a>
+
+        <button type="button" class="menu-icon" 
+        id="menuBtn" aria-label="Toggle navigation">☰</button>
+        </button>
+
+        <ul class="nav-links" id="sidebarNav">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="reflections.html">Reflections</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">NSTP 1 | ACADEMIC YEAR 2026-2027</p>
+
+            <h1>
+                Learning to Serve,
+                <span>Lead, and Make a Difference.</span>
+            </h1>
+
+            <p class="hero-description">
+                Welcome to my NSTP Learning Portfolio. This website
+                presents my learning experiences, personal reflections,
+                and understanding of citizenship, leadership,
+                community engagement, and nation-building.
+            </p>
+
+            <a href="reflections.html" class="main-button">
+                Explore My Learning
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="introduction">
+
+        <div class="section-heading">
+            <p class="subtitle">MY LEARNING JOURNEY</p>
+            <h2>A Journey of Learning and Service</h2>
+        </div>
+
+        <p>
+            The National Service Training Program (NSTP) provides
+            students with opportunities to understand their roles
+            and responsibilities as members of society. Through
+            the lessons and activities in this course, I aim to
+            develop a deeper appreciation of citizenship,
+            volunteerism, leadership, and social responsibility.
+        </p>
+
+        <p>
+            This portfolio serves as a collection of the knowledge,
+            insights, and experiences I gained throughout the course.
+            It also reflects how these lessons can be applied in
+            my daily life as a student and Filipino citizen.
+        </p>
+
+    </section>
+
+
+    <section class="portfolio">
+
+        <div class="section-heading">
+            <p class="subtitle">EXPLORE MY PORTFOLIO</p>
+            <h2>What You'll Find Here</h2>
+        </div>
+
+        <div class="card-container">
+
+            <div class="portfolio-card">
+                <div class="card-number">01</div>
+                <h3>About Me</h3>
+                <p>
+                    Get to know me, my background, and my expectations
+                    for the NSTP course.
+                </p>
+                <a href="aboutme.html">Learn More →</a>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="card-number">03</div>
+                <h3>Learning Reflections</h3>
+                <p>
+                    Read my personal insights and reflections
+                    about the lessons I have learned.
+                </p>
+                <a href="reflections.html">Read Reflections →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="closing">
+
+        <h2>Small Actions Can Create Meaningful Change.</h2>
+
+        <p>
+            Learning about citizenship is only the beginning.
+            What matters is how we apply these lessons in our
+            communities and everyday lives.
+        </p>
+
+    </section>
+
+</main>
+
+
+
+<footer>
+
+    <p>© 2026 My NSTP Learning Portfolio | NSTP 1</p>
+
+    <p>Learning, Serving, and Growing as a Filipino Citizen.</p>
+
+</footer>
+
+
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const sidebarNav = document.getElementById("sidebarNav");
+    const mainContent = document.getElementById("mainContent");
+
+    // Toggle sidebar visibility and shift main content when button is clicked
+    menuBtn.addEventListener("click", function () {
+        sidebarNav.classList.toggle("open");
+        menuBtn.classList.toggle("open");
+
+        if (mainContent) {
+            mainContent.classList.toggle("shifted");
+        }
+    });
+
+
+</script>
+
+</body>
+</html>

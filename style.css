@@ -1,0 +1,345 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f0;
+    color: #293d30;
+    line-height: 1.7;
+}
+header {
+    background-color: #f7f7f0;
+    padding: 20px 8%;
+    border-bottom: 1px solid #e1e5dc;
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+    color: #294a35;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+.menu-icon {
+    position: fixed;
+    top: 15px;
+    right: 25px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: #294a35;
+    cursor: pointer;
+    padding: 4px 10px;
+    line-height: 1;
+    z-index: 2000;
+    transition: color 0.3s ease;
+}
+
+.menu-icon.open {
+    color: #f7f7f0;
+}
+.nav-links {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 280px;
+    max-width: 85vw;
+    height: 100vh;
+    height: 100dvh;
+    background-color: #294a35;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding: 75px 30px 30px;
+    gap: 22px;
+    transition: right 0.3s ease;
+    z-index: 1001;
+    overflow-y: auto;
+}
+
+.nav-links.open {
+    right: 0;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #f7f7f0;
+    font-size: 16px;
+    transition: color 0.3s ease;
+    z-index: 1001;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #b7c9a9;
+}
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    padding: 80px 12%;
+    background-color: #e8ecdf;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.subtitle {
+    color: #78936d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #294a35;
+}
+
+.hero h1 span {
+    color: #78936d;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin-bottom: 30px;
+    color: #58675c;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #294a35;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.main-button:hover {
+    background-color: #45694e;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #294a35;
+}
+
+.introduction {
+    padding: 85px 12%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.introduction p {
+    margin-bottom: 18px;
+    color: #58675c;
+    text-align: justify;
+}
+
+.portfolio {
+    padding: 80px 8%;
+    background-color: #eef0e8;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.portfolio-card {
+    background-color: #fdfdf8;
+    padding: 35px;
+    border: 1px solid #e2e6dc;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-number {
+    color: #8da184;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.portfolio-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.portfolio-card p {
+    color: #68746a;
+    margin-bottom: 20px;
+}
+
+.portfolio-card a {
+    color: #45694e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.closing {
+    padding: 80px 12%;
+    text-align: center;
+}
+
+.closing h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.closing p {
+    max-width: 650px;
+    margin: auto;
+    color: #68746a;
+}
+
+footer {
+    background-color: #294a35;
+    color: #f7f7f0;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 850px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .hero {
+        padding: 70px 8%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .introduction,
+    .portfolio {
+        padding: 60px 8%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .menu-icon {
+        font-size: 28px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .introduction,
+    .portfolio {
+        padding: 50px 7%;
+    }
+
+    .portfolio-card {
+        padding: 25px;
+    }
+
+    .closing {
+        padding: 55px 7%;
+    }
+
+    .closing h2 {
+        font-size: 25px;
+    }
+
+    footer {
+        padding: 20px 10px;
+        font-size: 11px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 360px) {
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
